@@ -130,7 +130,7 @@ Expanding to additional operating systems is part of the project's long-term dir
 
 | Platform | Availability | Status |
 |:--|:--|:--|
-| Windows | Initial platform | Available |
+| Windows | Initial platform | In development |
 | Linux | Upcoming | In development |
 | macOS | Upcoming | In development |
 | Android | Future platform | Planned |
