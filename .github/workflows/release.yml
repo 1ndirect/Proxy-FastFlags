@@ -1,4 +1,4 @@
-name: Release Build (onefile + signing)
+name: Release Build (onefile)
 
 on:
   workflow_dispatch:
@@ -156,69 +156,7 @@ jobs:
           --clean `
           --uac-admin `
           --noupx `
-          --version-file=version.txt 
-          
-    # =====================================================
-    # CREATE SELF-SIGNED CERTIFICATE
-    # =====================================================
-
-    - name: Create self-signed certificate
-      shell: pwsh
-      run: |
-        $cert = New-SelfSignedCertificate `
-          -Type CodeSigningCert `
-          -Subject "CN=imgui.cc" `
-          -KeyAlgorithm RSA `
-          -KeyLength 4096 `
-          -CertStoreLocation "Cert:\CurrentUser\My"
-
-        $pwd = ConvertTo-SecureString "q8xv1pn4ztkw9ef0brycm6djlhi2ag" -Force -AsPlainText
-
-        Export-PfxCertificate `
-          -Cert $cert `
-          -FilePath cert.pfx `
-          -Password $pwd
-
-    # =====================================================
-    # LOCATE SIGNTOOL
-    # =====================================================
-
-    - name: Locate signtool
-      shell: pwsh
-      run: |
-        $signtool = Get-ChildItem "C:\Program Files (x86)\Windows Kits\10\bin\" `
-          -Recurse `
-          -Filter signtool.exe `
-          -ErrorAction SilentlyContinue |
-          Where-Object { $_.FullName -match "x64" } |
-          Select-Object -First 1 -ExpandProperty FullName
-
-        if (-not $signtool) {
-          throw "signtool.exe not found"
-        }
-
-        echo "SIGTOOL_PATH=$signtool" >> $env:GITHUB_ENV
-
-    # =====================================================
-    # SIGN EXECUTABLE
-    # =====================================================
-
-    - name: Sign executable
-      shell: pwsh
-      run: |
-        $exePath = "dist\Diversion.exe"
-
-        if (-not (Test-Path $exePath)) {
-          throw "Executable not found: $exePath"
-        }
-
-        & $env:SIGTOOL_PATH sign `
-          /f cert.pfx `
-          /p q8xv1pn4ztkw9ef0brycm6djlhi2ag `
-          /fd SHA256 `
-          /tr http://ts.quovadisglobal.com/eu `
-          /td SHA256 `
-          $exePath
+          --version-file=version.txt
 
     # =====================================================
     # PREPARE RELEASE ZIP
