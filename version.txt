@@ -16,11 +16,11 @@ VSVersionInfo(
         '040904B0',
         [
           StringStruct('CompanyName', 'Lumyna'),
-          StringStruct('FileDescription', 'Diversion - Demo'),
-          StringStruct('FileVersion', '3.6.7'),
+          StringStruct('FileDescription', 'Diversion'),
+          StringStruct('FileVersion', '3.6.8'),
           StringStruct('InternalName', '分流'),
-          StringStruct('LegalCopyright', '© Copyright 2026 – imgui.cc – All rights reserved.'),
-          StringStruct('LegalTrademarks', 'Diversion™ is a trademark of imgui.cc'),
+          StringStruct('LegalCopyright', '© Copyright 2026 – lumyna.cc – All rights reserved.'),
+          StringStruct('LegalTrademarks', 'Diversion™ is a trademark of lumyna.cc'),
           StringStruct('OriginalFilename', 'Diversion.exe'),
           StringStruct('ProductName', 'Diversion'),
           StringStruct('ProductVersion', '3.6.7')
