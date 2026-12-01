@@ -28,7 +28,7 @@
 
 <br>
 
-<sub>Currently under active development · Windows is the initial platform</sub>
+<sub>Project is patched. Fix is under active development · Windows is the initial platform</sub>
 
 <div align="center">
 
