@@ -34,7 +34,7 @@
 
 ## ✧ Latest Release
 
-### [Diversion v3.6.7](https://github.com/solvexel/Diversion/releases/download/v3.6.7/Diversion-3.6.7.zip)
+### [Diversion v3.6.8](https://github.com/solvexel/Diversion/releases/download/v3.6.8/Diversion-3.6.7.zip)
 
 [**Download for Windows**](https://github.com/solvexel/Diversion/releases/download/v3.6.7/Diversion-3.6.7.zip) · [All Releases](https://github.com/solvexel/Diversion/releases)
 
