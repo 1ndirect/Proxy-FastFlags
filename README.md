@@ -165,6 +165,13 @@ For bug reports, include relevant logs, reproduction steps, and screenshots when
 
 ---
 
+## ✦ Developers
+### V1
+* **@satlybpro**
+* **[@genocyder](https://discord.com/users/1451489285525209119)**
+* **[@popbob](https://discord.com/users/702054592262701127)**
+* **[@herfdiug](https://discordapp.com/users/333168913544380436)**
+
 <div align="center">
 
 <img src="assets/diversion.png" width="64" alt="Diversion">
